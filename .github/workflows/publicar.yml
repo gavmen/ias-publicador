@@ -1,0 +1,60 @@
+# Robô de publicação: a cada 15 minutos publica os posts APROVADOS da fila cujo horário chegou.
+# Também roda à mão em Actions > "Publicar no Instagram" > Run workflow (ex.: "conta", "ensaio", "conferir <id>").
+name: Publicar no Instagram
+
+on:
+  schedule:
+    - cron: "4,19,34,49 * * * *"   # UTC; o GitHub pode atrasar alguns minutos em horário de pico
+  workflow_dispatch:
+    inputs:
+      comando:
+        description: "vencidos | conta | ensaio | listar | conferir <id> | publicar <id>"
+        required: true
+        default: "vencidos"
+
+permissions:
+  contents: write   # para guardar o histórico e mover o post para publicados/
+
+concurrency:
+  group: publicar-instagram   # nunca duas rodadas ao mesmo tempo (evita post em dobro)
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Publicar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_HOST: ${{ vars.IG_HOST || 'graph.facebook.com' }}
+          MIDIA_URL_BASE: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}
+          COMANDO: ${{ github.event.inputs.comando || 'vencidos' }}
+        run: |
+          # aceita só os comandos conhecidos e ids simples (nada de texto livre no shell)
+          if ! [[ "$COMANDO" =~ ^(vencidos|conta|ensaio|listar)$|^(conferir|publicar)\ [a-z0-9-]+$ ]]; then
+            echo "comando não permitido: $COMANDO"; exit 2
+          fi
+          if [ -z "$IG_TOKEN" ] && [ "$COMANDO" != "ensaio" ] && [ "$COMANDO" != "listar" ]; then
+            if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+              # sem token ainda: a rodada agendada só avisa e termina sem erro (nada de e-mail a cada 15 min)
+              echo "::notice::Robô em espera: falta o segredo IG_TOKEN (Settings > Secrets and variables > Actions)."
+              exit 0
+            fi
+            echo "Falta o segredo IG_TOKEN (Settings > Secrets and variables > Actions)."; exit 2
+          fi
+          python3 publicacao/publicar.py $COMANDO
+
+      - name: Guardar o resultado no repositório
+        if: always()
+        run: |
+          git config user.name "robo-publicador"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A fila publicados
+          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+          git commit -m "publicador: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          echo "não consegui guardar o resultado"; exit 1

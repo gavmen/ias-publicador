@@ -1,0 +1,43 @@
+# Lê as métricas dos posts dos últimos 30 dias todo dia às 9h de Brasília e grava metricas/metricas.csv.
+# Se o token vencer, esta rodada falha e o GitHub manda e-mail: é o aviso para gerar outro.
+name: Métricas do Instagram
+
+on:
+  schedule:
+    - cron: "7 12 * * *"   # 12:07 UTC = 9:07 em Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-instagram
+  cancel-in-progress: false
+
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir o token e ler as métricas
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_HOST: ${{ vars.IG_HOST || 'graph.facebook.com' }}
+        run: |
+          if [ -z "$IG_TOKEN" ]; then
+            echo "::notice::Sem o segredo IG_TOKEN ainda; métricas ficam para quando a conta estiver ligada."
+            exit 0
+          fi
+          python3 publicacao/publicar.py conta
+          python3 publicacao/metricas.py --dias 30
+      - name: Guardar
+        run: |
+          git config user.name "robo-publicador"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A metricas
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "métricas: $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1

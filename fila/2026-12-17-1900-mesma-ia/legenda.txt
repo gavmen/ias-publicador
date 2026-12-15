@@ -1,0 +1,16 @@
+Mesma IA, outro resultado: o problema quase nunca é a IA. É o pedido.
+
+Fiz dois pedidos para a mesma IA (Gemini):
+1. "faz um post sobre café" → voltou um textão genérico.
+2. Um pedido com 3 partes → voltaram 3 legendas prontas para usar.
+
+As 3 partes de um pedido bom:
+PAPEL: quem a IA deve ser. "Você é redator de uma cafeteria de bairro."
+CONTEXTO: para quem e em que tom. "Público: quem trabalha de casa. Tom: leve e bem-humorado."
+FORMATO: o que você quer receber. "3 legendas curtas, de até 8 palavras cada."
+
+Copia o molde e testa no seu próximo pedido. As respostas do vídeo são reais, sem edição.
+
+Manda pra quem ainda pede "faz um post".
+
+Qual das 3 partes você mais esquece: papel, contexto ou formato?
