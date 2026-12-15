@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-23-1900-pedido-4-niveis",
+  "tipo": "carrossel",
+  "quando": "2026-12-23T19:00:00-03:00",
+  "aprovado": false,
+  "midia": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ],
+  "opcoes": {
+    "ia": false,
+    "colaboradores": []
+  },
+  "legenda_arquivo": "legenda.txt",
+  "notas": "Carrossel 03: o mesmo pedido em 4 níveis (Gemini 3.6 Flash grátis, 15/12, respostas reais). Legenda com o molde em texto e 'comenta 50'. Horário proposto; aguardando o ok do Gabriel."
+}

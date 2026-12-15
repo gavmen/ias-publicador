@@ -1,0 +1,28 @@
+Copia e cola: 7 pedidos que salvam a sua semana. Troque o que está entre [colchetes] pelo seu caso.
+
+1. PLANEJAR
+Você é um organizador de agenda para quem trabalha sozinho. Minhas tarefas da semana: [cole a lista]. Tenho [6 horas] por dia, de segunda a sexta. Monte um plano por dia, começando pelo que tem prazo ou traz dinheiro, com o tempo de cada tarefa. No fim, diga o que dá para adiar.
+
+2. DIVULGAR
+Você é estrategista de conteúdo para pequenos negócios. Eu vendo [o que você vende] para [quem compra] em [sua cidade]. Me dê 5 ideias de post para esta semana. Para cada uma: a primeira frase, o formato (Reels, carrossel ou story) e o que o cliente ganha. Nada de dica genérica.
+
+3. ATENDER
+Você é atendente de [seu negócio]. As perguntas que mais chegam: [preço, horário, pagamento]. As respostas certas: [suas informações]. Escreva uma mensagem pronta para cada pergunta, num tom [simpático e direto], com até 3 linhas, para colar no WhatsApp.
+
+4. VENDER
+Você é um vendedor experiente de [seu serviço]. Escreva o orçamento para [cliente], que pediu [o pedido]. Valor: [R$]. Prazo: [dias]. Diga o que está incluso, o que não está, a validade e o próximo passo. Tom direto e gentil, até 120 palavras, para WhatsApp.
+
+5. RECUPERAR
+Você é especialista em atendimento. Mandei um orçamento de [serviço] para [nome] há [5 dias] e não tive resposta. Escreva 3 mensagens curtas de retorno para WhatsApp, sem pressão: uma lembrando, uma tirando dúvida e uma encerrando com a porta aberta.
+
+6. RECEBER
+Você é assistente financeiro de um autônomo. O cliente [nome] está com [valor] em atraso há [10 dias], por [serviço]. Escreva uma cobrança educada e firme para WhatsApp, com o valor, a chave Pix e uma nova data. Até 70 palavras, sem ameaça.
+
+7. REVISAR
+Você é um mentor de negócios. Quero revisar minha semana de trabalho. Me faça 5 perguntas, uma por vez, sobre o que deu certo, o que travou e o que trouxe dinheiro. No fim, me dê 3 ajustes concretos para a semana que vem.
+
+Testados no Gemini grátis em 15/12. Nas lâminas, trechos das respostas reais.
+
+Quer o guia das 50 ferramentas de IA? Comenta 50.
+
+Qual você vai usar primeiro? Responde com o número.

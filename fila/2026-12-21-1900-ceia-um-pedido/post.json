@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-21-1900-ceia-um-pedido",
+  "tipo": "reels",
+  "quando": "2026-12-21T19:00:00-03:00",
+  "aprovado": false,
+  "midia": [
+    "video.mp4"
+  ],
+  "opcoes": {
+    "share_to_feed": true,
+    "audio_name": "IA Sem Limites · Ceia",
+    "teste": null,
+    "ia": false,
+    "colaboradores": []
+  },
+  "capa": "capa.jpg",
+  "legenda_arquivo": "legenda.txt",
+  "notas": "Peça 02 (34 s, 120 BPM, sem voz). Resposta real do Gemini 3.6 Flash (plano grátis) em 15/12/2026; trechos reais na tela. QA aprovado em tudo (movimento 89%, fantasma máx 3,3 px, zonas do Reels, -14,1 LUFS, sincronia -13 ms). Sem 'comenta 50'."
+}

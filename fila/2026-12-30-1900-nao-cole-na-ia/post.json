@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-30-1900-nao-cole-na-ia",
+  "tipo": "carrossel",
+  "quando": "2026-12-30T19:00:00-03:00",
+  "aprovado": false,
+  "midia": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg"
+  ],
+  "opcoes": {
+    "ia": false,
+    "colaboradores": []
+  },
+  "legenda_arquivo": "legenda.txt",
+  "notas": "Caminhos conferidos em 15/12/2026: ajuda da OpenAI e Canaltech (27/06/2026), central de privacidade do Gemini (24/11/2026) e blog do Google (16/11/2026), central de privacidade do Claude (03/08/2026). O controle 'Conteúdo do chat' do Gemini está liberando aos poucos: reconferir na véspera."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-28-1900-glossario-10-palavras",
+  "tipo": "carrossel",
+  "quando": "2026-12-28T19:00:00-03:00",
+  "aprovado": false,
+  "midia": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "opcoes": {
+    "ia": false,
+    "colaboradores": []
+  },
+  "legenda_arquivo": "legenda.txt",
+  "notas": "Glossário com 10 termos. Definições conferidas em 15/12/2026 no glossário de ML do Google, no curso de LLM do Google e na ajuda da OpenAI (token, data de corte). Usa 'comenta 50': testar a automação do direct antes."
+}
