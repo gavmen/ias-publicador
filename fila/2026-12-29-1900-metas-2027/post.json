@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-29-1900-metas-2027",
+  "tipo": "reels",
+  "quando": "2026-12-29T19:00:00-03:00",
+  "aprovado": false,
+  "midia": [
+    "video.mp4"
+  ],
+  "opcoes": {
+    "share_to_feed": true,
+    "audio_name": "IA Sem Limites · Metas",
+    "teste": null,
+    "ia": false,
+    "colaboradores": []
+  },
+  "capa": "capa.jpg",
+  "legenda_arquivo": "legenda.txt",
+  "notas": "Peça 04 (27 s, 120 BPM, sem voz). Resposta real do Gemini grátis (servido como gemini-3.8-flash) em 15/12/2026 19:54 UTC; na tela, só quebrada em linhas (conferido por script). QA aprovado em tudo (movimento 95%, fantasma máx 6,2 px, zonas do Reels, -14,1 LUFS, sincronia -7 ms). Sem 'comenta 50'."
+}

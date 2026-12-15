@@ -1,7 +1,7 @@
 Seu pedido está no nível 1? Fiz o teste com a mesma IA (Gemini grátis), 4 vezes, sempre pra vender o mesmo brigadeiro:
 
 Nível 1, vago: 4 opções de texto, 2.885 caracteres, e ainda inventou sabores e entrega.
-Nível 2, com papel: mudou a voz, mas inventou "segredo de vó" e "fornada novinha HOJE".
+Nível 2, com papel: mudou a voz, mas inventou “segredo de vó” e “fornada novinha HOJE”.
 Nível 3, com contexto: falou com quem compra, mas ainda em 2 opções.
 Nível 4, com formato: 1 mensagem pronta, com o preço, em menos de 50 palavras.
 

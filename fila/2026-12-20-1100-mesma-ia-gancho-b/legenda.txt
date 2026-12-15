@@ -1,14 +1,14 @@
-Você ainda pede "faz um post" pra IA? Então você recebe um textão genérico.
+Você ainda pede “faz um post” pra IA? Então você recebe um textão genérico.
 
 Fiz o teste com a mesma IA (Gemini):
-1. "faz um post sobre café" → voltou um textão com 4 opções e hashtags.
+1. “faz um post sobre café” → voltou um textão com 4 opções e hashtags.
 2. Um pedido com 3 partes → voltaram 3 legendas prontas para usar.
 
 O molde:
-PAPEL: quem a IA deve ser. "Você é redator de uma cafeteria de bairro."
-CONTEXTO: para quem e em que tom. "Público: quem trabalha de casa. Tom: leve e bem-humorado."
-FORMATO: o que você quer receber. "3 legendas curtas, de até 8 palavras cada."
+PAPEL: quem a IA deve ser. “Você é redator de uma cafeteria de bairro.”
+CONTEXTO: para quem e em que tom. “Público: quem trabalha de casa. Tom: leve e bem-humorado.”
+FORMATO: o que você quer receber. “3 legendas curtas, de até 8 palavras cada.”
 
 As respostas do vídeo são reais, sem edição.
 
-Sinceramente: você ainda pede "faz um post"? Responde sim ou não.
+Sinceramente: você ainda pede “faz um post”? Responde sim ou não.
