@@ -1,0 +1,20 @@
+10 palavras pra parar de boiar em IA.
+
+Salva pra consultar quando aparecer palavra nova:
+
+1. IA generativa: cria texto, imagem, áudio ou vídeo a partir de um pedido.
+2. Modelo (LLM): o motor por trás dos apps de IA.
+3. Prompt: o texto que você manda. Aqui a gente chama de pedido.
+4. Token: pedaços de palavras. É a régua da IA.
+5. Treinamento: quando o modelo aprende com uma montanha de texto.
+6. Ajuste fino: um segundo treino, focado numa tarefa.
+7. Temperatura: o botão da variação das respostas.
+8. Alucinação: resposta que parece certa, mas é falsa.
+9. Janela de contexto: quanto texto a IA leva em conta de uma vez.
+10. Agente: IA que planeja e executa ações por você.
+
+Definições conferidas em 15/12 no glossário de machine learning do Google e na central de ajuda da OpenAI.
+
+Quer o guia das 50 ferramentas de IA? Comenta 50.
+
+Qual dessas você já tinha ouvido sem saber o que era? Responde com o número.

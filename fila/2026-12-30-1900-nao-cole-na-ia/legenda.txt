@@ -1,0 +1,25 @@
+Você colou o quê no chat?
+
+Não cole na IA:
+1. Senhas e códigos (nem o que chega por SMS)
+2. Cartão e dados do banco
+3. Documentos: CPF, RG, foto de documento
+4. Dados de clientes
+5. Exames e contratos com nome e número de verdade
+
+Por quê: a central de privacidade do Gemini avisa: “Não insira informações confidenciais que você não queira que sejam revisadas”. Conversas revisadas por pessoas podem ficar guardadas por até 3 anos.
+
+O truque: troque o dado por um [campo], tipo [CLIENTE] ou [VALOR]. A IA trabalha do mesmo jeito e você completa depois, fora dela.
+
+Como desligar o treino:
+ChatGPT: Configurações > Controles de dados > desligue “Melhorar o modelo para todos”.
+Gemini: sua foto > Histórico do Gemini > desmarque “Conteúdo do chat”. A opção chegou em novembro e está liberando aos poucos. Se ainda não aparecer, desative o Histórico.
+Claude: seu nome > Configurações > Privacidade > desligue a opção de melhorar os modelos.
+
+Desligar não é apagar: o que já foi usado em treino continua lá, e as conversas ainda ficam guardadas por um tempo.
+
+Conferido nas páginas oficiais em 15/12/2026.
+
+Manda pra quem cola tudo na IA.
+
+Qual desses você já colou? Responde com o número, sem julgamento.

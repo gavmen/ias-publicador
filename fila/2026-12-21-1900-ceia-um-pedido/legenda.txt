@@ -1,0 +1,13 @@
+Ceia pra 12 pessoas: um pedido só.
+
+Copia, troca pelos seus números e cola na IA:
+
+Você é um chef de ceia de Natal. Vou receber 12 pessoas no dia 24: 2 crianças e 1 vegetariano. Tenho forno comum e até R$ 600. Quero: cardápio, lista de compras com quantidades e cronograma do dia 24, hora a hora, para servir às 21h.
+
+O que voltou (Gemini grátis, 15/12): cardápio com prato vegetariano, lista de compras com 23 itens e um cronograma das 10h às 21h, com pausa às 19h30 pra você se arrumar.
+
+Dois cuidados: a IA estimou preços com valores de 2023/2024 (confira no seu mercado) e citou calabresa na farofa sem pôr na lista. Revise antes de ir às compras.
+
+Manda pra quem vai receber a família este ano.
+
+Você vai receber quantas pessoas? Responde com o número.

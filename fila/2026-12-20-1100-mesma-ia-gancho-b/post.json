@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-20-1100-mesma-ia-gancho-b",
+  "tipo": "reels",
+  "quando": "2026-12-20T11:00:00-03:00",
+  "aprovado": false,
+  "midia": [
+    "video.mp4"
+  ],
+  "opcoes": {
+    "share_to_feed": true,
+    "audio_name": "IA Sem Limites · Mesma IA",
+    "teste": "MANUAL",
+    "ia": false,
+    "colaboradores": []
+  },
+  "capa": "capa.jpg",
+  "legenda_arquivo": "legenda.txt",
+  "notas": "Trial Reel (só para quem não segue): peça 01 com o gancho B 'Você ainda pede faz um post?'. MANUAL = não vai para os seguidores sozinho, porque é o mesmo vídeo de 17/12 com outra abertura. Comparar com 17/12 em 3-5 dias. Aguardando o ok do Gabriel."
+}
