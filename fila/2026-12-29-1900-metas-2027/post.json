@@ -11,7 +11,8 @@
     "audio_name": "IA Sem Limites · Metas",
     "teste": null,
     "ia": false,
-    "colaboradores": []
+    "colaboradores": [],
+    "thumb_offset_ms": 3017
   },
   "capa": "capa.jpg",
   "legenda_arquivo": "legenda.txt",
