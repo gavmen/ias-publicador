@@ -6,10 +6,14 @@ Uso (da raiz do repositório):
   python publicacao/buffer.py ID [ID...]      só esses
   python publicacao/buffer.py --aprovados     só os aprovados
 
-Sai um JSON por post: tipo no Instagram (reel ou post), horário em UTC, legenda, links públicos
-da mídia (raw.githubusercontent.com no commit atual, que precisa estar no GitHub) e o quadro da
-capa dos Reels em milissegundos (a API do Buffer não aceita imagem de capa própria).
-O Buffer baixa a mídia uma vez, na hora em que o post é criado.
+Sai um JSON por post, já no formato do create_post do Buffer: dueAt com fuso de Brasília,
+legenda, metadata.instagram (type reel/post, shouldShareToFeed, isAiGenerated e, no Trial Reel,
+trialReelGraduationStrategy), links públicos da mídia (raw.githubusercontent.com no commit atual,
+que precisa estar no GitHub) com o nome de arquivo para o upload_asset, e o quadro da capa dos
+Reels em milissegundos (o Buffer não aceita imagem de capa própria).
+Fluxo no conector: upload_asset(url, name) de cada mídia, esperar "ready" (list_assets), depois
+create_post(channelId, schedulingType="automatic", mode="customScheduled", dueAt, text, assets,
+metadata).
 """
 from __future__ import annotations
 
@@ -35,27 +39,34 @@ def base_url() -> str:
 
 
 def pacote(it: Item, base: str, pasta_fila: str) -> dict:
+    """Um post da fila no formato do create_post do Buffer (conector ou API)."""
     op = it.opcoes
     rel = os.path.relpath(it.pasta, os.getcwd()).replace(os.sep, "/")
     midia = []
     for nome in it.dados.get("midia", []):
         tipo = "video" if nome.lower().endswith((".mp4", ".mov")) else "image"
-        midia.append({"tipo": tipo, "url": f"{base}/{rel}/{nome}"})
-    quando = it.quando.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        # "nome" vai no upload_asset: o Buffer lê o formato pela extensão
+        midia.append({"tipo": tipo, "url": f"{base}/{rel}/{nome}", "nome": f"{it.id}-{nome}"})
+    instagram = {
+        "type": TIPO_INSTAGRAM[it.tipo],
+        "shouldShareToFeed": bool(op.get("share_to_feed", True)),
+        "isAiGenerated": bool(op.get("ia", False)),
+    }
+    if op.get("teste"):  # Trial Reel: "manual" (o dono libera para os seguidores) ou "automatic"
+        instagram["trialReelGraduationStrategy"] = str(op["teste"]).lower()
+    if op.get("colaboradores"):
+        instagram["collaborators"] = list(op["colaboradores"])
     p = {
         "id": it.id,
         "aprovado": bool(it.dados.get("aprovado")),
-        "instagram": TIPO_INSTAGRAM[it.tipo],
         "quando_brasilia": it.quando.strftime("%d/%m %H:%M"),
-        "dueAt": quando,
+        "dueAt": it.quando.isoformat(),  # ISO 8601 com fuso (-03:00), como o Buffer pede
         "texto": it.legenda,
         "midia": midia,
+        "metadata": {"instagram": instagram},
     }
-    if it.tipo == "reels":
-        p["thumbnail_offset_ms"] = op.get("thumb_offset_ms")
-        p["compartilhar_no_feed"] = op.get("share_to_feed", True)
-        if op.get("teste"):
-            p["trial_reel"] = op["teste"]
+    if it.tipo == "reels" and op.get("thumb_offset_ms") is not None:
+        p["thumbnail_offset_ms"] = int(op["thumb_offset_ms"])  # capa = quadro do vídeo
     return p
 
 

@@ -6,6 +6,24 @@ Roda de graça no GitHub Actions. **Nada vai ao ar sem `"aprovado": true` no `po
 Versão 1 · 15/12/2026 · testado de ponta a ponta contra uma API simulada (`publicacao/testes/testar.py`).
 Ainda não falou com a Meta de verdade: falta o token (ver "Configuração").
 
+## Publicação pelo Buffer (desde 17/12/2026)
+
+O caminho do app da Meta (segredo `IG_TOKEN`) não foi adiante. Quem publica agora é o **Buffer**
+(plano grátis), com o @iaprofundada conectado nele e o Claude agendando pelo conector do Buffer.
+
+1. O post entra na fila com `"aprovado": false` e só muda com o ok do Gabriel (`publicar.py aprovar ID`).
+2. `python publicacao/buffer.py --aprovados` monta, para cada post aprovado, o pacote no formato do
+   `create_post` do Buffer: `dueAt` com fuso de Brasília, legenda, `metadata.instagram`
+   (reel ou post, Trial Reel quando houver) e os links públicos da mídia neste repositório,
+   presos ao commit.
+3. O Claude sobe cada mídia com `upload_asset` (o Buffer baixa pelo link) e cria o post com
+   `create_post` (`schedulingType: automatic`, `mode: customScheduled`). Dá para editar ou apagar
+   no Buffer até o horário.
+
+Limites do Buffer grátis: 10 posts agendados por canal de cada vez; Reels com áudio de até 128 kbps
+(os da fila estão em ~115 kbps); capa do Reels só por quadro do vídeo (`thumb_offset_ms`).
+O workflow "Publicar no Instagram" ficou só com a rodada manual, para não postar em dobro.
+
 ## Como funciona
 
 1. **Produção.** O Claude produz a peça (Reels, carrossel, imagem ou story) e põe na fila com `enfileirar.py`.

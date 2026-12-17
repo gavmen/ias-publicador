@@ -1,10 +1,12 @@
-# Robô de publicação: a cada 15 minutos publica os posts APROVADOS da fila cujo horário chegou.
+# Robô de publicação pela API da Meta: publicava os posts APROVADOS da fila cujo horário chegou (rodada automática desligada; ver abaixo).
 # Também roda à mão em Actions > "Publicar no Instagram" > Run workflow (ex.: "conta", "ensaio", "conferir <id>").
 name: Publicar no Instagram
 
 on:
-  schedule:
-    - cron: "4,19,34,49 * * * *"   # UTC; o GitHub pode atrasar alguns minutos em horário de pico
+  # Rodada automática DESLIGADA em 17/12/2026: quem publica agora é o Buffer (ver README).
+  # Religar só se o Buffer sair de cena, senão o mesmo post sai duas vezes.
+  # schedule:
+  #   - cron: "4,19,34,49 * * * *"   # UTC; o GitHub pode atrasar alguns minutos em horário de pico
   workflow_dispatch:
     inputs:
       comando:
