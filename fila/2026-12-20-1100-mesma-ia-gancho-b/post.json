@@ -2,7 +2,7 @@
   "id": "2026-12-20-1100-mesma-ia-gancho-b",
   "tipo": "reels",
   "quando": "2026-12-20T11:00:00-03:00",
-  "aprovado": false,
+  "aprovado": true,
   "midia": [
     "video.mp4"
   ],
@@ -16,5 +16,6 @@
   },
   "capa": "capa.jpg",
   "legenda_arquivo": "legenda.txt",
-  "notas": "Trial Reel (só para quem não segue): peça 01 com o gancho B 'Você ainda pede faz um post?'. MANUAL = não vai para os seguidores sozinho, porque é o mesmo vídeo de 17/12 com outra abertura. Comparar com 17/12 em 3-5 dias. Aguardando o ok do Gabriel."
+  "notas": "Trial Reel (só para quem não segue): peça 01 com o gancho B 'Você ainda pede faz um post?'. MANUAL = não vai para os seguidores sozinho, porque é o mesmo vídeo de 17/12 com outra abertura. Comparar com 17/12 em 3-5 dias. Aguardando o ok do Gabriel.",
+  "aprovado_em": "2026-12-17T13:13:58.245003+00:00"
 }

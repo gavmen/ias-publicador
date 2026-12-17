@@ -2,7 +2,7 @@
   "id": "2026-12-26-1100-audio-da-pra-ler",
   "tipo": "reels",
   "quando": "2026-12-26T11:00:00-03:00",
-  "aprovado": false,
+  "aprovado": true,
   "midia": [
     "video.mp4"
   ],
@@ -16,5 +16,6 @@
   },
   "capa": "capa.jpg",
   "legenda_arquivo": "legenda.txt",
-  "notas": "Peça 03 (27 s, 120 BPM, sem voz). Caminho do app conferido no blog do WhatsApp (21/11/2024) e em fontes de 2025 e 2026; texto da transcrição é exemplo e está rotulado assim na tela. QA aprovado em tudo (movimento 94%, fantasma máx 7,5 px, zonas do Reels, -14,1 LUFS, sincronia -19 ms). Sem 'comenta 50'."
+  "notas": "Peça 03 (27 s, 120 BPM, sem voz). Caminho do app conferido no blog do WhatsApp (21/11/2024) e em fontes de 2025 e 2026; texto da transcrição é exemplo e está rotulado assim na tela. QA aprovado em tudo (movimento 94%, fantasma máx 7,5 px, zonas do Reels, -14,1 LUFS, sincronia -19 ms). Sem 'comenta 50'.",
+  "aprovado_em": "2026-12-17T13:13:58.407571+00:00"
 }

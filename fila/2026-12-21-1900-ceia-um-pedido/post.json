@@ -2,7 +2,7 @@
   "id": "2026-12-21-1900-ceia-um-pedido",
   "tipo": "reels",
   "quando": "2026-12-21T19:00:00-03:00",
-  "aprovado": false,
+  "aprovado": true,
   "midia": [
     "video.mp4"
   ],
@@ -16,5 +16,6 @@
   },
   "capa": "capa.jpg",
   "legenda_arquivo": "legenda.txt",
-  "notas": "Peça 02 (34 s, 120 BPM, sem voz). Resposta real do Gemini 3.6 Flash (plano grátis) em 15/12/2026; trechos reais na tela. QA aprovado em tudo (movimento 89%, fantasma máx 3,3 px, zonas do Reels, -14,1 LUFS, sincronia -13 ms). Sem 'comenta 50'."
+  "notas": "Peça 02 (34 s, 120 BPM, sem voz). Resposta real do Gemini 3.6 Flash (plano grátis) em 15/12/2026; trechos reais na tela. QA aprovado em tudo (movimento 89%, fantasma máx 3,3 px, zonas do Reels, -14,1 LUFS, sincronia -13 ms). Sem 'comenta 50'.",
+  "aprovado_em": "2026-12-17T13:13:58.299910+00:00"
 }

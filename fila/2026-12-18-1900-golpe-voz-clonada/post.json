@@ -2,7 +2,7 @@
   "id": "2026-12-18-1900-golpe-voz-clonada",
   "tipo": "carrossel",
   "quando": "2026-12-18T19:00:00-03:00",
-  "aprovado": false,
+  "aprovado": true,
   "midia": [
     "01.jpg",
     "02.jpg",
@@ -18,5 +18,6 @@
     "colaboradores": []
   },
   "legenda_arquivo": "legenda.txt",
-  "notas": "Carrossel 01 (modelo risografia). Horário proposto; aguardando o ok do Gabriel."
+  "notas": "Carrossel 01 (modelo risografia). Horário proposto; aguardando o ok do Gabriel.",
+  "aprovado_em": "2026-12-17T13:13:58.137862+00:00"
 }

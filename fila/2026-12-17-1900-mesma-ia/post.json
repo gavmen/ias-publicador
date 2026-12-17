@@ -2,7 +2,7 @@
   "id": "2026-12-17-1900-mesma-ia",
   "tipo": "reels",
   "quando": "2026-12-17T19:00:00-03:00",
-  "aprovado": false,
+  "aprovado": true,
   "midia": [
     "video.mp4"
   ],
@@ -16,5 +16,6 @@
   },
   "capa": "capa.jpg",
   "legenda_arquivo": "legenda.txt",
-  "notas": "Peça 01 (motion graphics 2D). Horário proposto; aguardando o ok do Gabriel."
+  "notas": "Peça 01 (motion graphics 2D). Horário proposto; aguardando o ok do Gabriel.",
+  "aprovado_em": "2026-12-17T13:13:58.086293+00:00"
 }

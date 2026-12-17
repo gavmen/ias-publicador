@@ -2,7 +2,7 @@
   "id": "2026-12-30-1900-nao-cole-na-ia",
   "tipo": "carrossel",
   "quando": "2026-12-30T19:00:00-03:00",
-  "aprovado": false,
+  "aprovado": true,
   "midia": [
     "01.jpg",
     "02.jpg",
@@ -19,5 +19,6 @@
     "colaboradores": []
   },
   "legenda_arquivo": "legenda.txt",
-  "notas": "Caminhos conferidos em 15/12/2026: ajuda da OpenAI e Canaltech (27/06/2026), central de privacidade do Gemini (24/11/2026) e blog do Google (16/11/2026), central de privacidade do Claude (03/08/2026). O controle 'Conteúdo do chat' do Gemini está liberando aos poucos: reconferir na véspera."
+  "notas": "Caminhos conferidos em 15/12/2026: ajuda da OpenAI e Canaltech (27/06/2026), central de privacidade do Gemini (24/11/2026) e blog do Google (16/11/2026), central de privacidade do Claude (03/08/2026). O controle 'Conteúdo do chat' do Gemini está liberando aos poucos: reconferir na véspera.",
+  "aprovado_em": "2026-12-17T13:13:58.560588+00:00"
 }
